@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة girder_large_image للغة APL
 
 مكتبة girder_large_image للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `girder_large_image`.
